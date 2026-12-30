@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-30T09:18:27.942166Z",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: MIKI.PROVIDERINFO data set was successfully created.",
+    "NOTE: There were 21 observations read from the data set MIKI.PROVIDERINFO.",
+    "NOTE: PROCEDURE IMPORT used",
+    "NOTE: PROCEDURE CONTENTS used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
