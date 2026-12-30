@@ -1,0 +1,216 @@
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        MIKI.PROVIDERINFO      Observations          21
+                         Member Type          DATA                   Variables             78
+                         Engine               PARQUET                Indexes               0
+                         Created              12/30/2026 09:18:09    Observation Length    864
+                         Last Modified        12/30/2026 09:18:09    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+                                      Data Set Page Size  65536
+                                      Max Obs per Page    75
+                                      Filename            ././providerinfo.parquet
+                                      Release Created     1.5.150
+                                      Host Created        LINUX
+                                      Inode Number        2191472
+                                      Access Permission   rw-r--r--
+                                      File Size (bytes)   66789
+
+
+                                       Alphabetic List of Variables and Attributes
+
+                           #    Variable                     Type    Len    Format    Informat
+
+                           3    ADDRESS                      Char     36    $36.      $36.
+                          45    ADJ_AIDE                     Char      9    $9.       $9.
+                          46    ADJ_LPN                      Char      9    $9.       $9.
+                          47    ADJ_RN                       Char      9    $9.       $9.
+                          48    ADJ_TOTAL                    Char      9    $9.       $9.
+                          35    AIDHRD                       Char      9    $9.       $9.
+                          11    BEDCERT                      Num       8              BEST32.
+                          17    CCRC_FACIL                   Char      3    $3.       $3.
+                          13    CERTIFICATION                Char     23    $23.      $23.
+                          20    CHOW_LAST_12MOS              Char      3    $3.       $3.
+                           4    CITY                         Char     18    $18.      $18.
+                          73    CMPLNT_CNT                   Num       8              BEST32.
+                           9    COUNTY_NAME                  Char     11    $11.      $11.
+                           8    COUNTY_SSA                   Char      5    $5.       $5.
+                          56    CYCLE_1_DEFS                 Num       8              BEST32.
+                          59    CYCLE_1_DEFS_SCORE           Num       8              BEST32.
+                          58    CYCLE_1_NFROMCOMP            Num       8              BEST32.
+                          57    CYCLE_1_NFROMDEFS            Num       8              BEST32.
+                          60    CYCLE_1_NUMREVIS             Num       8              BEST32.
+                          61    CYCLE_1_REVISIT_SCORE        Num       8              BEST32.
+                          55    CYCLE_1_SURVEY_DATE          Char     12    $12.      $12.
+                          62    CYCLE_1_TOTAL_SCORE          Num       8              BEST32.
+                          64    CYCLE_2_DEFS                 Num       8              BEST32.
+                          67    CYCLE_2_DEFS_SCORE           Num       8              BEST32.
+                          66    CYCLE_2_NFROMCOMP            Num       8              BEST32.
+                          65    CYCLE_2_NFROMDEFS            Num       8              BEST32.
+                          68    CYCLE_2_NUMREVIS             Num       8              BEST32.
+                          69    CYCLE_2_REVISIT_SCORE        Num       8              BEST32.
+                          63    CYCLE_2_SURVEY_DATE          Char     12    $12.      $12.
+                          70    CYCLE_2_TOTAL_SCORE          Num       8              BEST32.
+                          41    EXP_AIDE                     Char      9    $9.       $9.
+                          42    EXP_LPN                      Char      9    $9.       $9.
+                          43    EXP_RN                       Char      9    $9.       $9.
+                          44    EXP_TOTAL                    Char      9    $9.       $9.
+                          78    FILEDATE                     Char     12    $12.      $12.
+                          74    FINE_CNT                     Num       8              BEST32.
+                          75    FINE_TOT                     Num       8              BEST32.
+                          72    INCIDENT_CNT                 Num       8              BEST32.
+                          14    INHOSP                       Char      3    $3.       $3.
+                          15    LBN                          Char     49    $49.      $49.
+                          19    OLDSURVEY                    Char      3    $3.       $3.
+                          23    OVERALL_RATING               Char      3    $3.       $3.
+                          24    overall_rating_fn            Char      1    $1.       $1.
+                          10    OWNERSHIP                    Char     29    $29.      $29.
+                          16    PARTICIPATION_DATE           Char     12    $12.      $12.
+                          76    PAYDEN_CNT                   Num       8              BEST32.
+                           7    PHONE                        Char     12    $12.      $12.
+                          53    PREV_SRVY_DT_F               Char     12    $12.      $12.
+                          54    PREV_TOT_HTH_DFCNCY          Char      4    $4.       $4.
+                           2    PROVNAME                     Char     45    $45.      $45.
+                           1    PROVNUM                      Char      8    $8.       $8.
+                          40    PTHRD                        Char      9    $9.       $9.
+                          34    PT_STAFFING_FLAG             Char     20    $20.      $20.
+                          27    QUALITY_RATING               Char      3    $3.       $3.
+                          28    quality_rating_fn            Char      1    $1.       $1.
+                          21    RESFAMCOUNCIL                Char     10    $10.      $10.
+                          12    RESTOT                       Char      7    $7.       $7.
+                          37    RNHRD                        Char      9    $9.       $9.
+                          31    RN_STAFFING_RATING           Char      3    $3.       $3.
+                          32    RN_staffing_rating_fn        Char     22    $22.      $22.
+                          52    R_HTH_SCOPE                  Char     16    $16.      $16.
+                          51    R_HTH_SVRTY                  Char     40    $40.      $40.
+                          49    R_SRVY_DT_F                  Char     39    $39.      $39.
+                          50    R_TOT_HTH_DFCNCY             Char     16    $16.      $16.
+                          18    SFF                          Char      3    $3.       $3.
+                          22    SPRINKLER_STATUS             Char      5    $5.       $5.
+                          33    STAFFING_FLAG                Char     20    $20.      $20.
+                          29    STAFFING_RATING              Char      3    $3.       $3.
+                          30    staffing_rating_fn           Char     22    $22.      $22.
+                           5    STATE                        Char      4    $4.       $4.
+                          25    SURVEY_RATING                Char      3    $3.       $3.
+                          26    survey_rating_fn             Char      1    $1.       $1.
+                          39    TOTHRD                       Char      9    $9.       $9.
+                          38    TOTLICHRD                    Char      9    $9.       $9.
+                          77    TOT_PENLTY_CNT               Num       8              BEST32.
+                          36    VOCHRD                       Char      9    $9.       $9.
+                          71    WEIGHTED_ALL_CYCLES_SCORE    Char      9    $9.       $9.
+                           6    ZIP                          Char      7    $7.       $7.
+
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     2
+
+PROVNAME                                       ADDRESS                               CITY                STATE  ZIP
+-----------------------------------------------------------------------------------------------------------------------
+BURNS NURSING HOME, INC.                       701 MONROE STREET NW                  RUSSELLVILLE        AL     35653
+COOSA VALLEY NURSING FACILITY                  315 WEST HICKORY STREET               SYLACAUGA           AL     35150
+SAUER HEALTH CARE                              1635 WEST SERVICE DRIVE               WINONA              MN     55987
+SAINT ANNE EXTENDED HEALTHCARE                 1347 WEST BROADWAY                    WINONA              MN     55987
+LAKE WINONA MANOR                              865 MANKATO AVENUE                    WINONA              MN     55987
+CREST VIEW LUTHERAN HOME                       4444 RESERVOIR BOULEVARD NORTHEAST    COLUMBIA HEIGHTS    MN     55421
+HIGHLAND CHATEAU HEALTH CARE CENTER            2319 WEST SEVENTH STREET              SAINT PAUL          MN     55116
+WALKER METHODIST HEALTH CENTER                 3737 BRYANT AVENUE SOUTH              MINNEAPOLIS         MN     55409
+ST ANTHONY PARK HOME                           2237 COMMONWEALTH AVENUE              SAINT PAUL          MN     55108
+MOUNT OLIVET CAREVIEW HOME                     5517 LYNDALE AVENUE SOUTH             MINNEAPOLIS         MN     55419
+PARK HEALTH A VILLA CENTER                     4415 WEST 36 1/2 STREET               SAINT LOUIS PARK    MN     55416
+HILLCREST OF WAYZATA REHABILITATION & HCC      15409 WAYZATA BOULEVARD               WAYZATA             MN     55391
+THE ESTATES AT ROSEVILLE LLC                   2727 NORTH VICTORIA                   ROSEVILLE           MN     55113
+THE ESTATES AT ST LOUIS PARK LLC               3201 VIRGINIA AVENUE SOUTH            SAINT LOUIS PARK    MN     55426
+GOOD SAMARITAN SOCIETY - AMBASSADOR            8100 MEDICINE LAKE ROAD               NEW HOPE            MN     55427
+GUARDIAN ANGELS CARE CENTER                    400 EVANS AVENUE                      ELK RIVER           MN     55330
+INTERFAITH CARE CENTER                         811 THIRD STREET                      CARLTON             MN     55718
+NEILSON PLACE                                  1000 ANNE STREET NORTHWEST            BEMIDJI             MN     56601
+SUNNYSIDE HEALTH CARE CENTER                   512 SKYLINE BOULEVARD                 CLOQUET             MN     55720
+MOORHEAD REHABILITATION & HEALTHCARE CENTER    2810 SECOND AVENUE NORTH              MOORHEAD            MN     56560
+ST LUCAS CARE CENTER                           500 SOUTHEAST FIRST STREET            FARIBAULT           MN     55021
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     3
+
+Obs PROVNAME                                      ADDRESS                              CITY               STATE ZIP
+
+  1 BURNS NURSING HOME, INC.                      701 MONROE STREET NW                 RUSSELLVILLE       AL    35653
+  2 COOSA VALLEY NURSING FACILITY                 315 WEST HICKORY STREET              SYLACAUGA          AL    35150
+  3 SAUER HEALTH CARE                             1635 WEST SERVICE DRIVE              WINONA             MN    55987
+  4 SAINT ANNE EXTENDED HEALTHCARE                1347 WEST BROADWAY                   WINONA             MN    55987
+  5 LAKE WINONA MANOR                             865 MANKATO AVENUE                   WINONA             MN    55987
+  6 CREST VIEW LUTHERAN HOME                      4444 RESERVOIR BOULEVARD NORTHEAST   COLUMBIA HEIGHTS   MN    55421
+  7 HIGHLAND CHATEAU HEALTH CARE CENTER           2319 WEST SEVENTH STREET             SAINT PAUL         MN    55116
+  8 WALKER METHODIST HEALTH CENTER                3737 BRYANT AVENUE SOUTH             MINNEAPOLIS        MN    55409
+  9 ST ANTHONY PARK HOME                          2237 COMMONWEALTH AVENUE             SAINT PAUL         MN    55108
+ 10 MOUNT OLIVET CAREVIEW HOME                    5517 LYNDALE AVENUE SOUTH            MINNEAPOLIS        MN    55419
+ 11 PARK HEALTH A VILLA CENTER                    4415 WEST 36 1/2 STREET              SAINT LOUIS PARK   MN    55416
+ 12 HILLCREST OF WAYZATA REHABILITATION & HCC     15409 WAYZATA BOULEVARD              WAYZATA            MN    55391
+ 13 THE ESTATES AT ROSEVILLE LLC                  2727 NORTH VICTORIA                  ROSEVILLE          MN    55113
+ 14 THE ESTATES AT ST LOUIS PARK LLC              3201 VIRGINIA AVENUE SOUTH           SAINT LOUIS PARK   MN    55426
+ 15 GOOD SAMARITAN SOCIETY - AMBASSADOR           8100 MEDICINE LAKE ROAD              NEW HOPE           MN    55427
+ 16 GUARDIAN ANGELS CARE CENTER                   400 EVANS AVENUE                     ELK RIVER          MN    55330
+ 17 INTERFAITH CARE CENTER                        811 THIRD STREET                     CARLTON            MN    55718
+ 18 NEILSON PLACE                                 1000 ANNE STREET NORTHWEST           BEMIDJI            MN    56601
+ 19 SUNNYSIDE HEALTH CARE CENTER                  512 SKYLINE BOULEVARD                CLOQUET            MN    55720
+ 20 MOORHEAD REHABILITATION & HEALTHCARE CENTER   2810 SECOND AVENUE NORTH             MOORHEAD           MN    56560
+ 21 ST LUCAS CARE CENTER                          500 SOUTHEAST FIRST STREET           FARIBAULT          MN    55021
+
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     4
+
+PROVNAME                                       ADDRESS                               CITY                STATE  ZIP
+-----------------------------------------------------------------------------------------------------------------------
+SAUER HEALTH CARE                              1635 WEST SERVICE DRIVE               WINONA              MN     55987
+SAINT ANNE EXTENDED HEALTHCARE                 1347 WEST BROADWAY                    WINONA              MN     55987
+LAKE WINONA MANOR                              865 MANKATO AVENUE                    WINONA              MN     55987
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     5
+
+
+--------
+       3
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     6
+
+Count in
+   55987
+--------
+       3
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     7
+
+
+--------
+      19
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     8
+
+  Number
+    in 7
+   Metro
+Counties
+--------
+      10
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026     9
+
+  Number
+    in 7   Percent
+   Metro  in Metro
+Counties  Counties
+------------------
+      10  0.526316
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026    10
+
+ Nursing
+    Home   Percent
+    Area  in Metro
+   Codes  Counties
+------------------
+       9  0.473684
+                                                   The Jenner System            09:18 Wednesday, December 30, 2026    11
+
+ Nursing
+    Home   Percent
+    Area  in Metro
+   Codes  Counties
+------------------
+       9  0.473684

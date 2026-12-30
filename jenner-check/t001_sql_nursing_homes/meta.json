@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sql_nursing_homes",
+  "source_file": "SAS_with_SQL_Nursing_Homes.sas",
+  "source_blob_sha": "ab471d31364aa465f721cb3d523978f5aaa8f180",
+  "source_commit": "01947cda81a24089d7715223f3f4b3dd283d81b2",
+  "notes": "PROC IMPORT + PROC SQL counting exercise on CMS ProviderInfo; script identical except FILENAME path (relative, TERMSTR dropped); autoexec writes a 21-row sample of ProviderInfo_Download.csv and assigns the Miki libref."
+}
